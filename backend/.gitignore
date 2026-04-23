@@ -1,0 +1,8 @@
+# Dependências do PHP
+vendor/
+
+# Configurações sensíveis
+.env
+
+# Logs
+*.log
